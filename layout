@@ -1,0 +1,57 @@
+bubble-shooter-platform/
+│
+├── backend/
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── database.py
+│   │   ├── models.py
+│   │   ├── schemas.py
+│   │   ├── security.py
+│   │   │
+│   │   ├── routers/
+│   │   │   ├── auth.py
+│   │   │   ├── levels.py
+│   │   │   ├── progress.py
+│   │   │   ├── attempts.py
+│   │   │   └── admin.py
+│   │   │
+│   │   └── services/
+│   │       ├── level_service.py
+│   │       └── game_validation.py
+│   │
+│   ├── requirements.txt
+│   └── Dockerfile
+│
+├── admin/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   ├── api.js
+│   │   ├── editor.js
+│   │   ├── levels.js
+│   │   └── dashboard.js
+│   └── assets/
+│
+├── godot/
+│   ├── project.godot
+│   ├── scenes/
+│   │   ├── MainUI.tscn
+│   │   ├── LevelSelection.tscn
+│   │   ├── Gameplay.tscn
+│   │   └── Results.tscn
+│   ├── scripts/
+│   │   ├── MainUI.gd
+│   │   ├── LevelManager.gd
+│   │   ├── GameManager.gd
+│   │   ├── BubbleManager.gd
+│   │   ├── Cannon.gd
+│   │   └── APIClient.gd
+│   └── assets/
+│
+├── database/
+│   └── schema.sql
+│
+├── render.yaml
+├── .env.example
+└── README.md
